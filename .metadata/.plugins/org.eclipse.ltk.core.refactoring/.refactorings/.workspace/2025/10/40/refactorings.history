@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Delete resource &apos;FirstTest/src/main/webapp/MemberDAO.jsp&apos;" deleteContents="false" description="Delete resource &apos;FirstTest/src/main/webapp/MemberDAO.jsp&apos;" element1="/FirstTest/src/main/webapp/MemberDAO.jsp" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1759284907933"/>
+</session>
